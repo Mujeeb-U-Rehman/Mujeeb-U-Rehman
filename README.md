@@ -141,7 +141,6 @@ A real-time network packet sniffer with a Tkinter GUI, capturing and inspecting 
 
 - 🥇 **Best Student of the Year** — The Citizens Foundation (8th grade) — youngest-ever recipient of an award typically given to 10th graders
 - 🎓 **Dean's Honours** — top 10% of class, BS Cybersecurity
-- ✈️ Accepted to the **2026 DGIST D-SURF Summer Fellowship**, South Korea
 - 📜 **Google Cybersecurity** & **IBM Cybersecurity Fundamentals** certified
 
 ## 🤝 Let's Connect
