@@ -20,14 +20,12 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 BS Cybersecurity student at **Ghulam Ishaq Khan Institute of Engineering Sciences & Technology (GIK Institute)**, Pakistan — ranked **top 10%** of class with **Dean's Honours**
-- 🔐 Long-term goal: a **PhD in Cryptography**, with a focus on **Post-Quantum Cryptography**
-- 🇰🇷 Currently a **2026 DGIST D-SURF Fellow** at Daegu Gyeongbuk Institute of Science & Technology, South Korea — researching symmetric-key and post-quantum cryptography under **Prof. Wonseok Choi**, Cryptology & Information Security Lab
+- 🎓 BS Cybersecurity student at **Ghulam Ishaq Khan Institute of Engineering Sciences & Technology (GIK Institute)
 - 🛰️ Final Year Project: **GPS spoofing detection for UAVs**, combining sensor fusion and Kalman filtering
-- 🦠 My origin story: a ransomware attack in 9th grade encrypted my family's files with AES-256. Instead of just being frustrated, I got curious about *how* it worked — that curiosity became my career
+- 🦠 My origin story: a ransomware attack in 9th grade encrypted my family's files with AES-256. Instead of just being frustrated, I got curious about *how* it worked — that curiosity                            became my career
 - 📜 **Google Cybersecurity Certified** · **IBM Cybersecurity Fundamentals Certified**
-- 🌐 Fluent in Sindhi, Urdu & English — currently learning German, Arabic & Pashto
-- 🏸 Off the keyboard: badminton, and formerly organizing all-Pakistan SPIE Optica events
+- 🌐 Fluent in Urdu & English — currently learning German, Arabic & Pashto
+- 🏸 Off the keyboard: badminton, Football , Watching movies
 
 ## ⚡ What I'm Up To
 
