@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=Cybersecurity+Researcher+%26+Cryptography+Enthusiast;Post-Quantum+Cryptography+%7C+Secure+Protocol+Design;Network+Security+%7C+Penetration+Testing+%7C+Threat+Detection;Python+%7C+C%2B%2B+%7C+Wireshark+%7C+Nmap+%7C+Scapy;Secure+Software+Design+%7C+Ethical+Hacking;Future+PhD+Candidate+in+Cryptography" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=900&lines=Cybersecurity+Researcher+%26+Cryptography+Enthusiast;Post-Quantum+Cryptography+%7C+Secure+Protocol+Design;Network+Security+%7C+Penetration+Testing+%7C+Threat+Detection;Python+%7C+C%2B%2B+%7C+Wireshark+%7C+Nmap+%7C+Scapy;Secure+Software+Design+%7C+Ethical+Hacking" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=Mujeeb-U-Rehman&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS" />
 <a href="https://github.com/Mujeeb-U-Rehman?tab=followers"><img src="https://img.shields.io/github/followers/Mujeeb-U-Rehman?style=for-the-badge&color=39FF14&logo=github&label=FOLLOWERS" /></a>
