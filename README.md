@@ -5,7 +5,7 @@
 <a href="https://www.linkedin.com/in/mujeeb-u-rehman-8bb721327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:mrburero@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Location-Topi%2C_Pakistan-1a3409?style=for-the-badge&logo=googlemaps&logoColor=39FF14" />
-<img src="https://img.shields.io/badge/Status-DGIST_Summer_Fellow_2026-1a3409?style=for-the-badge&logo=southkorea&logoColor=39FF14" />
+
 
 <br/>
 
